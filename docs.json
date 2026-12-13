@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: Francia (1309 estudios de Aptología)",
- "description": "1309 estudios abiertos de vivienda en Francia (Aptología, CC BY 4.0)",
+ "name": "Guías de datos de vivienda: Francia (1311 estudios de Aptología)",
+ "description": "1311 estudios abiertos de vivienda en Francia (Aptología, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-francia-db780"
  },
